@@ -1,0 +1,402 @@
+{
+  "actualizado": "2026-12-07T22:29:16.087925Z",
+  "total": 66,
+  "licitaciones": [
+    {
+      "CodigoExterno": "1057402-209-LS26",
+      "Nombre": "Contratación de Servicios Especializados para el Desarrollo de Sistemas Informáticos del Hospital Clínico de Magallanes",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-08T18:00:00"
+    },
+    {
+      "CodigoExterno": "1057417-86-LR26",
+      "Nombre": "Convenio suministro Insumos Introductores y Guía Hemodinamia con software QFR en comodato",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-05T17:00:00"
+    },
+    {
+      "CodigoExterno": "1057545-131-LE26",
+      "Nombre": "Término Desarrollo de Arquitectura Ingeniería y Especialidades Proyecto Construcción CESAMCO de Las Ánimas Comuna de Valdivia",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:01:00"
+    },
+    {
+      "CodigoExterno": "1057898-85-LR26",
+      "Nombre": "ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1057980-2-LR26",
+      "Nombre": "Desarrollo de Arquitectura Ingeniería y Especialidades Proyecto Construcción Hospital de Panguipulli",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-04T15:01:00"
+    },
+    {
+      "CodigoExterno": "1079650-101-LE26",
+      "Nombre": "Adq. Holter Presión y Software Policlínico HGGB",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:01:00"
+    },
+    {
+      "CodigoExterno": "1121-5-LE26",
+      "Nombre": "Adquisición y Renovación de Licencias de Software",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T15:00:00"
+    },
+    {
+      "CodigoExterno": "1126922-49-LP26",
+      "Nombre": "CONSULTORÍA REPOSICIÓN ESCUELA RURAL CRISTO REY",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:01:00"
+    },
+    {
+      "CodigoExterno": "1152-3-LS10",
+      "Nombre": "Consultoría de diseño CONSTRUCCION CENTRO CERRADO CENTENARIO DE LA REGION METROPOLITANA",
+      "CodigoEstado": 5,
+      "FechaCierre": null
+    },
+    {
+      "CodigoExterno": "1171317-106-LP26",
+      "Nombre": "CONTRATACIÓN SERVICIOS DE SOFTWARE CHILLÁN",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:00:00"
+    },
+    {
+      "CodigoExterno": "1180703-38-LR26",
+      "Nombre": "CONSULTORÍA DESARROLLO PROYECTO ARQUITECTURA Y ESPECIALIDADES PARA EL PROYECTO CONSTRUCCIÓN CENTRO ONCOLÓGICO COMUNA ARICA CÓDIGO BIP 40061392-0",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-23T15:00:00"
+    },
+    {
+      "CodigoExterno": "1247197-115-LR26",
+      "Nombre": "SOFTWARE DE REGISTRO CLÍNICO Y ESTADÍSTICO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-29T12:00:00"
+    },
+    {
+      "CodigoExterno": "1261-42-LE26",
+      "Nombre": "Licencias Software CAD para Programa GORE RM",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1305541-7-LE26",
+      "Nombre": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE BASE Y SOFTWARE ESPECÍFICO PARA ESTABLECIMIENTOS EDUCACIONALES Y OFICINAS DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T16:00:00"
+    },
+    {
+      "CodigoExterno": "1314-8-LP26",
+      "Nombre": "LICENCIAS PERPETUAS DE SOFTWARE VEEAM BACKUP",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:01:00"
+    },
+    {
+      "CodigoExterno": "1388974-32-LE26",
+      "Nombre": "SERVICIO DE SOFTWARE WEB FUNCIONARIOS APS 2027",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T15:00:00"
+    },
+    {
+      "CodigoExterno": "1414396-32-LE26",
+      "Nombre": "Elementos para el desarrollo de habilidades JJII",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T18:05:00"
+    },
+    {
+      "CodigoExterno": "1415862-23-L126",
+      "Nombre": "LICENCIA DE SOFTWARE PARA GESTOR DOCUMENTAL",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:05:00"
+    },
+    {
+      "CodigoExterno": "1415862-24-LE26",
+      "Nombre": "SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO DE ISL",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T15:00:00"
+    },
+    {
+      "CodigoExterno": "1456840-4-LP26",
+      "Nombre": "Software de Gestión Integral SLEP del Reloncaví",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1456841-6-LE26",
+      "Nombre": "Software de Presupuesto Compras e Inventario SLEP",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1562-97-LE26",
+      "Nombre": "LICENCIAS SOFTWARE - DISEÑO DE VENTILACIÓN MINERA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T16:00:00"
+    },
+    {
+      "CodigoExterno": "1658-310-LE26",
+      "Nombre": "P. 366-2026 SUSCRIPCIÓN DE LICENCIAS DE SOFTWARE DE EDICIÓN MULTIMEDIA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "1997-12-LE26",
+      "Nombre": "ESTUDIO TÉCNICO Y DESARROLLO DE PROYECTOS EN UPF",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T16:00:00"
+    },
+    {
+      "CodigoExterno": "2324-142-LP26",
+      "Nombre": "LICITACIÓN PÚBLICA N° 120  2026 “ADQUISICIÓN DE ARTÍCULOS DE RECREACIÓN Y DEPORTE DESTINADOS A PREMIAR LA PARTICIPACIÓN EN ACTIVIDADES DE CIERRE DE AÑO DE NIÑOS Y NIÑAS DE LA COMUNA DE PUERTO MONTT DIRECCION DE DESARROLLO COMUNITARIO MUNICIPALIDAD DE PU",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:01:00"
+    },
+    {
+      "CodigoExterno": "2345-223-LE26",
+      "Nombre": "Servicio para la Producción y Desarrollo del Evento Celebración del Año Nuevo",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T15:01:00"
+    },
+    {
+      "CodigoExterno": "2452-33-LE26",
+      "Nombre": "BATERÍA DE EVALUACIÓN ADOS-2 Y SOFTWARE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T16:00:00"
+    },
+    {
+      "CodigoExterno": "2483-285-LE26",
+      "Nombre": "“SERVICIO INTEGRAL DE PRODUCCIÓN Y DESARROLLO DE EVENTOS DESTINADOS A LA ACTIVIDAD ´QUILICURA JOVEN: SUEÑA Y TRANSFORMA´”",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T15:01:00"
+    },
+    {
+      "CodigoExterno": "2483-307-LP26",
+      "Nombre": "CONSTRUCCIÓN CENTRO DE DESARROLLO COMUNITARIO VILLA CIUDAD NUEVA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T15:01:00"
+    },
+    {
+      "CodigoExterno": "2490-116-LP26",
+      "Nombre": "“ELABORACIÓN PLAN DE DESARROLLO COMUNAL PLADECO DE PROVIDENCIA 2028 - 2033”",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:10:00"
+    },
+    {
+      "CodigoExterno": "2658-377-L126",
+      "Nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T15:00:00"
+    },
+    {
+      "CodigoExterno": "2667-98-LE26",
+      "Nombre": "DIAGNÓSTICO INSTITUCIONAL ESTRATÉGICO Y PLAN DE DESARROLLO 2027 – 2030 PARA LICEOS BICENTENARIOS DE LA COMUNA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-18T15:00:00"
+    },
+    {
+      "CodigoExterno": "2713-224-LE26",
+      "Nombre": "DAF-ADQUISICIONDE LICENCIAS DE SOFTWARE FOLIO 1500",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:30:00"
+    },
+    {
+      "CodigoExterno": "2719-55-L126",
+      "Nombre": "SOFTWARE DE CONTROL DE ASISTENCIA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:01:00"
+    },
+    {
+      "CodigoExterno": "2724-63-LE26",
+      "Nombre": "SERVICIO DE PRODUCCION DE EVENTO PARA DESARROLLO DE CELEBRACION JUVENIL FIN DE AÑO 2026",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T15:36:00"
+    },
+    {
+      "CodigoExterno": "2734-24-LE26",
+      "Nombre": "SOFTWARE DE REGISTRO Y CONTROL DE ASISTENCIA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T17:45:00"
+    },
+    {
+      "CodigoExterno": "2760-141-LE26",
+      "Nombre": "RENOVACION LICENCIAMIENTO DEL SOFTWARE KASPERSKY",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "2852-79-LE26",
+      "Nombre": "CONTRATACIÓN DE SERVICIO DE PRODUCCIÓN Y DESARROLLO DE CIERRE DE AÑO CASA DE LA CULTURA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T09:45:00"
+    },
+    {
+      "CodigoExterno": "2910-34-CO26",
+      "Nombre": "REACTIVOS SOFTWARE Y COMODATO EQUIPOS LABORATORIO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "2952-23-LP26",
+      "Nombre": "SERVICIO DE DESARROLLO DE CONTROLADOR DE VUELO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:01:00"
+    },
+    {
+      "CodigoExterno": "3000-47-LE26",
+      "Nombre": "LICENCIAS SOFTWARE DE DISEÑO INFORMÁTICA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T11:00:00"
+    },
+    {
+      "CodigoExterno": "3017-103-L126",
+      "Nombre": "RENOVACION SOPORTE EXTENDIDO SOFTWARE DEPTO TECNICO SECPLAN LOTA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:33:00"
+    },
+    {
+      "CodigoExterno": "3596-41-LE26",
+      "Nombre": "CONSULTORÍA DISEÑO AV. VICTOR FAZZIO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T15:01:00"
+    },
+    {
+      "CodigoExterno": "3656-198-LE26",
+      "Nombre": "CONTRATACION DE APOYO ADMINISTRATIVO DIRECCIÓN DE DESARROLLO COMUNITARIO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:01:00"
+    },
+    {
+      "CodigoExterno": "3656-212-LE26",
+      "Nombre": "RENOVACION DE LICENCIAS DE SOFTWARE DE DISEÑO ASISTIDO POR COMPUTADOR CAD",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T11:00:00"
+    },
+    {
+      "CodigoExterno": "3666-19-LP26",
+      "Nombre": "Provisión de Software",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-22T12:00:00"
+    },
+    {
+      "CodigoExterno": "4023-35-LE26",
+      "Nombre": "Consultoría Diseño Plaza Murmuntani - 2° Llamado",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T13:21:00"
+    },
+    {
+      "CodigoExterno": "4090-27-L126",
+      "Nombre": "SOFTWARE CARRERA FUNCIONARIA DESAM",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T11:00:00"
+    },
+    {
+      "CodigoExterno": "425-80-LE26",
+      "Nombre": "Adquisición de Equipos para Desarrollo de Solucion",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T16:00:00"
+    },
+    {
+      "CodigoExterno": "425-83-LE26",
+      "Nombre": "Reclutamiento Jefe Depto Desarrollo Institucional",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T16:00:00"
+    },
+    {
+      "CodigoExterno": "4284-216-L126",
+      "Nombre": "Adquisición de materiales y útiles quirúrgicos toldos y pendones para desarrollo de actividades del Programa gestión Ambiental según NUMERAL 5 B.A.G Bases administrativas Generales",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T16:39:00"
+    },
+    {
+      "CodigoExterno": "4301-77-LR26",
+      "Nombre": "implementación y arriendo plataforma de software",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T10:00:00"
+    },
+    {
+      "CodigoExterno": "4810-27-L126",
+      "Nombre": "BB y SS para desarrollo de Prog MJH",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-10T15:00:00"
+    },
+    {
+      "CodigoExterno": "5240-116-LE26",
+      "Nombre": "ACTUALIZACIÓN DE SOFTWARE FORENSE ",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-18T15:30:00"
+    },
+    {
+      "CodigoExterno": "539119-110-LE26",
+      "Nombre": "ADQUISICIÓN DE EQUIPOS DE FRÍO Y CALOR POR LÍNEA PARA DISTINTOS JARDINES INFANTILES DEPENDIENTES DEL DEPARTAMENTO DE PLANIFICACIÓN Y DESARROLLO SOCIAL B.6 DE LA DIRECCIÓN DE BIENESTAR DE CARABINEROS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-15T15:00:00"
+    },
+    {
+      "CodigoExterno": "548874-103-LE26",
+      "Nombre": "Licen. Software Lookback y Optimal Workshop",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-17T15:30:00"
+    },
+    {
+      "CodigoExterno": "5539-29-LE26",
+      "Nombre": "RENOVACIÓN DE LICENCIAS DE SOFTWARE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T16:00:00"
+    },
+    {
+      "CodigoExterno": "5586-195-LE26",
+      "Nombre": "JG ADQUISICIÓN DE LICENCIA ANUAL DEL SOFTWARE WOOCLAP",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T15:00:00"
+    },
+    {
+      "CodigoExterno": "599-49-LP26",
+      "Nombre": "LICENCIAS SOFTWARE ORACLE PEOPLESOFT Y SOPORTE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T18:00:00"
+    },
+    {
+      "CodigoExterno": "722-10-LE26",
+      "Nombre": "Sistemas de desarrollo plataforma GORE",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-15T15:01:00"
+    },
+    {
+      "CodigoExterno": "752-50-LE26",
+      "Nombre": "Adquisición de Suscripciones de Software",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-09T15:30:00"
+    },
+    {
+      "CodigoExterno": "761-36-LE26",
+      "Nombre": "CONSULTORÍA ELAB. DE ESTRATEGIA URAI E11056-2026",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-18T15:30:00"
+    },
+    {
+      "CodigoExterno": "769-109-L126",
+      "Nombre": "PLATAFORMA DESARROLLO RECLUTAMIENTO PERSONAL SSA PP 136-2026",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-15T15:00:00"
+    },
+    {
+      "CodigoExterno": "812261-85-LP26",
+      "Nombre": "SERVICIO SOFTWARE Y EQUIPO EN COMODATO LABORATARIO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-14T16:00:00"
+    },
+    {
+      "CodigoExterno": "834259-65-L126",
+      "Nombre": "CONSULTORÍA AMBIENTAL PTAS SAN LEÓN DE MORZA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T10:00:00"
+    },
+    {
+      "CodigoExterno": "977274-2-LE26",
+      "Nombre": "ADQ LICENCIAS DE SOFTWARE PARA LA MZS CONCEPCION",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-11T16:00:00"
+    }
+  ]
+}
