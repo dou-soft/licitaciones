@@ -1,0 +1,6 @@
+      - run: python scripts/fetch.py
+        env:
+          MP_TICKET: ${{ secrets.MP_TICKET }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
