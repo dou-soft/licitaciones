@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licitaciones</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+    input { width: 100%; padding: .6rem; margin: 1rem 0; }
+    li { padding: .6rem 0; border-bottom: 1px solid #ddd; list-style: none; }
+    small { color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Licitaciones Mercado Público</h1>
+  <small id="fecha"></small>
+  <input id="q" placeholder="Buscar...">
+  <ul id="lista"></ul>
+  <script>
+    let items = [];
+    fetch("data/licitaciones.json").then(r => r.json()).then(d => {
+      items = d.licitaciones;
+      document.getElementById("fecha").textContent =
+        `Actualizado: ${new Date(d.actualizado).toLocaleString("es-CL")} · ${d.total} licitaciones`;
+      render(items);
+    });
+    document.getElementById("q").addEventListener("input", e => {
+      const t = e.target.value.toLowerCase();
+      render(items.filter(i => i.Nombre.toLowerCase().includes(t)));
+    });
+    function render(arr) {
+      document.getElementById("lista").innerHTML = arr.map(i =>
+        `<li><a target="_blank" href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=${i.CodigoExterno}">
+          ${i.Nombre}</a><br><small>${i.CodigoExterno}</small></li>`).join("");
+    }
+  </script>
+</body>
+</html>
