@@ -6,6 +6,7 @@ from html import escape
 TICKET = os.environ["MP_TICKET"]
 BASE = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
 PALABRAS = ["xrf", "rfx", "rayos x", "rayos equis", "fluorescencia de rayos x", "espectrómetro", "espectrometro", "analizador portátil", "analizador portatil", "geología", "geologia", "geológico", "geologico", "minería", "mineria", "minero", "mantenimiento preventivo", "equipos sem", "microscopio", "microscopios", "insumos de laboratorio"]  # [] = todas
+ARCHIVO = "docs/data/licitaciones.json"
 URL_DETALLE = "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion="
 
 
