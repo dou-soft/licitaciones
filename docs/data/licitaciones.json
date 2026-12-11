@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T12:31:43.226818Z",
-  "total": 46,
+  "actualizado": "2026-12-11T12:20:51.085313Z",
+  "total": 47,
   "licitaciones": [
     {
       "CodigoExterno": "1057049-464-CO26",
@@ -9,28 +9,16 @@
       "FechaCierre": "2026-12-21T15:30:00"
     },
     {
-      "CodigoExterno": "1057539-175-LP26",
-      "Nombre": "Convenio De Mantenimiento Preventivo Y Correctivo De Analizadores Biomédicos",
+      "CodigoExterno": "1057489-382-LE26",
+      "Nombre": "Servicio de Mantenimiento Preventivo y Correctivo de Arco C Philips perteneciente al Servicio de Pabellón Central del Hospital del Salvador",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:00:00"
+      "FechaCierre": "2026-12-21T15:00:00"
     },
     {
       "CodigoExterno": "1057539-176-LR26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO- CORRECTIVO TAC INCLUYE VISITA DIAGNÓSTICO Y REPUESTOS SOLIC 2026-1342",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-18T15:00:00"
-    },
-    {
-      "CodigoExterno": "1057540-92-LE26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA EQUIPOS DE LAVACHATAS DEL HOSPITAL PENCO LIRQUEN",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:03:00"
-    },
-    {
-      "CodigoExterno": "1057548-30-LE26",
-      "Nombre": "Mantenimiento Preventivo Redes de Gases C",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:01:00"
     },
     {
       "CodigoExterno": "1075963-450-LP26",
@@ -55,6 +43,18 @@
       "Nombre": "SERVICIO DE LEVANTAMIENTO, CATASTRO, DIAGNÓSTICO TÉCNICO, REPARACIÓN Y MANTENIMIENTO PREVENTIVO DEL ASCENSOR Y SUS COMPONENTES DEL EDIFICIO INSTITUCIONAL SLEP ANTOFAGASTA",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-14T22:00:00"
+    },
+    {
+      "CodigoExterno": "1388974-31-LE26",
+      "Nombre": "REPARACION Y MANTENIMIENTO PREVENTIVO ASCENSORES",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T17:00:00"
+    },
+    {
+      "CodigoExterno": "14-40-LE26",
+      "Nombre": "SOPORTE TECNICO HITACHI VANTARA STANDARD",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-15T15:00:00"
     },
     {
       "CodigoExterno": "1447790-14-LE26",
@@ -105,28 +105,22 @@
       "FechaCierre": "2026-12-28T17:20:00"
     },
     {
-      "CodigoExterno": "1642-39-LE26",
-      "Nombre": "MANTENCION PREVENTIVA Y CORRECTIVA DEL EQ RAYOS X",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:34:00"
-    },
-    {
       "CodigoExterno": "1660-177-LP26",
       "Nombre": "CONVENIO SUMINISTRO DE INSUMOS DE LABORATORIO",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-15T17:42:00"
     },
     {
-      "CodigoExterno": "1947-208-LP26",
-      "Nombre": "650 CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA EQUIPOS DE FUNCIÓN CARDIOVASCULAR DEL HOSPITAL DE NIÑOS DR. ROBERTO DEL RÍO [CAF]",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:00:00"
-    },
-    {
       "CodigoExterno": "1947-220-LP26",
       "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA MÁQUINA DE ANESTESIA MONITORES MULTIPARÁMETROS VENTILADORES MECÁNICOS INVASIVOS Y CUNAS RADIANTES PARA EL HOSPITAL DE NIÑOS DR. ROBERTO DEL RÍO MMT",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-17T15:00:00"
+    },
+    {
+      "CodigoExterno": "1952-111-LE26",
+      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA SISTEMA PUESTA A TIERRA DEL HOSPITAL DE VILLARRICA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T15:00:00"
     },
     {
       "CodigoExterno": "2137-22-LP26",
@@ -169,6 +163,12 @@
       "Nombre": "SERVICIO MANTENIMIENTO EQUIPOS DE RAYOS X DENTAL",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-14T15:00:00"
+    },
+    {
+      "CodigoExterno": "2974-109-L126",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA LOS GRUPOS ELECTRÓGENOS Y GENERADORES ELÉCTRICOS PERTENECIENTES A LA D.B.S.(642/2026)",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T09:00:00"
     },
     {
       "CodigoExterno": "3326-68-LE26",
@@ -231,6 +231,12 @@
       "FechaCierre": "2026-12-11T15:00:00"
     },
     {
+      "CodigoExterno": "5349-162-LE26",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAVACHATAS QUE INCLUYE REPUESTOS DEL HPH",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-22T15:01:00"
+    },
+    {
       "CodigoExterno": "5520-89-I226",
       "Nombre": "Servicio de Arriendo de Camión Aljibe y Pluma con Estándar Minero",
       "CodigoEstado": 5,
@@ -241,6 +247,12 @@
       "Nombre": "ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-21T18:00:00"
+    },
+    {
+      "CodigoExterno": "564162-184-L126",
+      "Nombre": "Solicitud N° 95249 - Insumos de Laboratorio- CC 11 /PS 1845",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-16T15:00:00"
     },
     {
       "CodigoExterno": "564162-189-L126",
@@ -261,22 +273,16 @@
       "FechaCierre": "2026-12-14T15:00:00"
     },
     {
-      "CodigoExterno": "761391-176-L126",
-      "Nombre": "DE/74/CURSO DE OPERACIÓN PARA MÁQUINAS RAYOS X ",
+      "CodigoExterno": "732-22-LE26",
+      "Nombre": "PASAJES INTERNACIONALES PARA SUBSECRETARÍA MINERÍA",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T15:00:00"
+      "FechaCierre": "2026-12-23T15:01:00"
     },
     {
       "CodigoExterno": "812261-91-LP26",
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-14T16:00:00"
-    },
-    {
-      "CodigoExterno": "948354-179-LE26",
-      "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA EL BALÓN DE CONTRAPULSACIÓN CARDIOSAVE HYBRID POR UN PERIODO DE 7 MESES PARA EL HOSPITAL DIPRECA ",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-10T16:00:00"
     }
   ]
 }
