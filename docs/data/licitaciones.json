@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T12:20:51.085313Z",
-  "total": 47,
+  "actualizado": "2026-12-14T12:36:20.546958Z",
+  "total": 49,
   "licitaciones": [
     {
       "CodigoExterno": "1057049-464-CO26",
@@ -11,6 +11,12 @@
     {
       "CodigoExterno": "1057489-382-LE26",
       "Nombre": "Servicio de Mantenimiento Preventivo y Correctivo de Arco C Philips perteneciente al Servicio de Pabellón Central del Hospital del Salvador",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T15:00:00"
+    },
+    {
+      "CodigoExterno": "1057489-389-LE26",
+      "Nombre": "Servicio de Mantenimiento Preventivo para Equipo de Rayos X marca Philips modelo Essenta DR por un periodo de doce 12 meses perteneciente al Servicio de Urgencias del Hospital del Salvador",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-21T15:00:00"
     },
@@ -51,16 +57,16 @@
       "FechaCierre": "2026-12-21T17:00:00"
     },
     {
+      "CodigoExterno": "1422825-39-LP26",
+      "Nombre": "CONTRATO DE SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS REFRIGERADORES DEL HOSPITAL CARLOS VAN BUREN",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-04T16:00:00"
+    },
+    {
       "CodigoExterno": "14-40-LE26",
       "Nombre": "SOPORTE TECNICO HITACHI VANTARA STANDARD",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-15T15:00:00"
-    },
-    {
-      "CodigoExterno": "1447790-14-LE26",
-      "Nombre": "ADQUISICIÓN DE RAYOS X DENTAL PROYECTO HPC",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-11T15:01:00"
     },
     {
       "CodigoExterno": "1469-431-L126",
@@ -123,6 +129,12 @@
       "FechaCierre": "2026-12-21T15:00:00"
     },
     {
+      "CodigoExterno": "2115-40-LE26",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO DE CALDERAS DEL CRS DE MAIPÚ",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-24T11:24:00"
+    },
+    {
       "CodigoExterno": "2137-22-LP26",
       "Nombre": "LICITACION INSUMOS DE LABORATORIO",
       "CodigoEstado": 5,
@@ -151,12 +163,6 @@
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE ASCENSORES DE EDIFICIOS SAN MARTÍN 950 DE SANTIAGO SAN MARTÍN N° 521 Y CHACABUCO N° 195 DE COLINA  ",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-22T15:00:00"
-    },
-    {
-      "CodigoExterno": "2180-20-LE26",
-      "Nombre": "Servicio de mantenimiento preventivo de ascensores marca OTIS",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-11T15:30:00"
     },
     {
       "CodigoExterno": "2395-52-L126",
@@ -204,7 +210,7 @@
       "CodigoExterno": "425-84-LE26",
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE TABLEROS ELÉCTRICOS PARA PALACIO DE TRIBUNALES DE JUSTICIA",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-11T15:00:00"
+      "FechaCierre": "2026-12-15T15:00:00"
     },
     {
       "CodigoExterno": "4464-52-LP26",
@@ -223,12 +229,6 @@
       "Nombre": "cc 035 ccdp 95333 - Servicio de mantenimiento Preventivo y correctivo equipamiento de elaboración y sanitización",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-14T15:00:00"
-    },
-    {
-      "CodigoExterno": "5067-220-L126",
-      "Nombre": "CC 40 CDP 93499 - Servicio de mantenimiento preventivo y correctivo de unidades de energización ininterrumpida (UPS)",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-11T15:00:00"
     },
     {
       "CodigoExterno": "5349-162-LE26",
@@ -261,6 +261,12 @@
       "FechaCierre": "2026-12-15T15:00:00"
     },
     {
+      "CodigoExterno": "564162-193-L126",
+      "Nombre": "Solicitud N° 95220 - Insumos de laboratorio CC 16 / PS 1813",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-18T15:00:00"
+    },
+    {
       "CodigoExterno": "635-217-LE26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE SILLÓN DENTAL Y EQUIPOS PROFILAXIS DENTAL DE LA UNIDAD DE SALUD DEL PERSONAL",
       "CodigoEstado": 5,
@@ -283,6 +289,12 @@
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-14T16:00:00"
+    },
+    {
+      "CodigoExterno": "948354-190-LE26",
+      "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON REPUESTOS INCLUIDOS PARA TEST DE ESFUERZO FULL VISIÓN MODELO TMX 428 PARA EL HOSPITAL DIPRECA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-21T16:00:00"
     }
   ]
 }
