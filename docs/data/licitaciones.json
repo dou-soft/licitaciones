@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T11:39:54.715966Z",
-  "total": 39,
+  "actualizado": "2026-12-18T11:32:55.993731Z",
+  "total": 35,
   "licitaciones": [
     {
       "CodigoExterno": "1057049-464-CO26",
@@ -24,13 +24,7 @@
       "CodigoExterno": "1057539-176-LR26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO- CORRECTIVO TAC INCLUYE VISITA DIAGNÓSTICO Y REPUESTOS SOLIC 2026-1342",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-18T15:00:00"
-    },
-    {
-      "CodigoExterno": "1075963-450-LP26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO AMBULANCIAS Y CAMIONETAS DEL HJNC",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-17T17:30:00"
+      "FechaCierre": "2026-12-23T15:00:00"
     },
     {
       "CodigoExterno": "1224953-35-CO26",
@@ -55,12 +49,6 @@
       "Nombre": "CONTRATO DE SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS REFRIGERADORES DEL HOSPITAL CARLOS VAN BUREN",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-04T16:00:00"
-    },
-    {
-      "CodigoExterno": "1499-218-LP26",
-      "Nombre": "SAM Servicios de mantenimiento preventivo y correctivo de equipos clínicos ",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-17T18:00:00"
     },
     {
       "CodigoExterno": "1499-219-LP26",
@@ -99,12 +87,6 @@
       "FechaCierre": "2026-12-28T16:00:00"
     },
     {
-      "CodigoExterno": "1947-220-LP26",
-      "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA MÁQUINA DE ANESTESIA MONITORES MULTIPARÁMETROS VENTILADORES MECÁNICOS INVASIVOS Y CUNAS RADIANTES PARA EL HOSPITAL DE NIÑOS DR. ROBERTO DEL RÍO MMT",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-17T15:00:00"
-    },
-    {
       "CodigoExterno": "1952-111-LE26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA SISTEMA PUESTA A TIERRA DEL HOSPITAL DE VILLARRICA",
       "CodigoEstado": 5,
@@ -121,18 +103,6 @@
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO DE CALDERAS DEL CRS DE MAIPÚ",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-24T11:24:00"
-    },
-    {
-      "CodigoExterno": "2137-22-LP26",
-      "Nombre": "LICITACION INSUMOS DE LABORATORIO",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-17T11:08:00"
-    },
-    {
-      "CodigoExterno": "2145-86-L126",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE AMBULANCIA DE EMERGENCIA, HOSPITAL SAN PEDRO DE LOS VILOS",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-16T20:00:00"
     },
     {
       "CodigoExterno": "2145-94-LE26",
@@ -153,10 +123,10 @@
       "FechaCierre": "2026-12-22T15:00:00"
     },
     {
-      "CodigoExterno": "2974-109-L126",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA LOS GRUPOS ELECTRÓGENOS Y GENERADORES ELÉCTRICOS PERTENECIENTES A LA D.B.S.(642/2026)",
+      "CodigoExterno": "2178-31-L126",
+      "Nombre": "Servicio de mantenimiento preventivo y correctivo de ascensores del edificio tribunales Coronel",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-16T09:00:00"
+      "FechaCierre": "2027-01-04T15:30:00"
     },
     {
       "CodigoExterno": "3326-68-LE26",
@@ -171,16 +141,34 @@
       "FechaCierre": "2026-12-21T15:30:00"
     },
     {
-      "CodigoExterno": "407-168-LP26",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA EQUIPAMIENTO INDUSTRIAL CENTRAL ALIMENTACIÓN ",
+      "CodigoExterno": "3840-15-LE26",
+      "Nombre": "Estudio Hidrogeológico Abasto Agua Potable Gorbea",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-16T15:00:00"
+      "FechaCierre": "2026-12-23T15:30:00"
     },
     {
       "CodigoExterno": "407-176-LR26",
       "Nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE CENTRALES TÉRMICAS",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-07T15:00:00"
+    },
+    {
+      "CodigoExterno": "407-180-LP26",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y REPARATIVO FULL REPUESTOS PARA MAMÓGRAFO DE IMAGENOLOGÍA",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-06T15:00:00"
+    },
+    {
+      "CodigoExterno": "407-181-LP26",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y REPARATIVO PARA CITÓMETROS DE FLUJO DEL SERVICIO DE ANATOMÍA PATOLÓGICA ",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-06T15:00:00"
+    },
+    {
+      "CodigoExterno": "407-184-CO26",
+      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA EQUIPOS DE REHABILIDACIÓN FÍSICA DEL SERVICIO DE REHABILIDACIÓN FÍSICA DEL HGGB",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-05T17:00:00"
     },
     {
       "CodigoExterno": "4464-58-LE26",
@@ -195,22 +183,10 @@
       "FechaCierre": "2026-12-22T15:01:00"
     },
     {
-      "CodigoExterno": "5520-89-I226",
-      "Nombre": "Servicio de Arriendo de Camión Aljibe y Pluma con Estándar Minero",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-17T17:00:00"
-    },
-    {
       "CodigoExterno": "552578-71-LE26",
       "Nombre": "ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-21T18:00:00"
-    },
-    {
-      "CodigoExterno": "564162-184-L126",
-      "Nombre": "Solicitud N° 95249 - Insumos de Laboratorio- CC 11 /PS 1845",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-16T15:00:00"
     },
     {
       "CodigoExterno": "564162-193-L126",
@@ -219,16 +195,16 @@
       "FechaCierre": "2026-12-18T15:00:00"
     },
     {
-      "CodigoExterno": "635-217-LE26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE SILLÓN DENTAL Y EQUIPOS PROFILAXIS DENTAL DE LA UNIDAD DE SALUD DEL PERSONAL",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-16T15:30:00"
-    },
-    {
       "CodigoExterno": "732-22-LE26",
       "Nombre": "PASAJES INTERNACIONALES PARA SUBSECRETARÍA MINERÍA",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-23T15:01:00"
+    },
+    {
+      "CodigoExterno": "813-136-LE26",
+      "Nombre": "LLAMA A LICITACIÓN PÚBLICA PARA LA PP  03.2027 ADQUISICIÓN DEL SERVICIO DE  MANTENIMIENTO PREVENTIVO Y CALIBRACIÓN  A BOMBAS DE MUESTREOS PERTENECIENTE A LA SECCION RIESGOS QUÍMICOS",
+      "CodigoEstado": 5,
+      "FechaCierre": "2026-12-30T15:00:00"
     },
     {
       "CodigoExterno": "948354-190-LE26",
