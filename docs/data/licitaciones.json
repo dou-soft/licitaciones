@@ -1,25 +1,7 @@
 {
-  "actualizado": "2026-12-21T11:41:21.057885Z",
-  "total": 41,
+  "actualizado": "2026-12-23T11:38:22.317943Z",
+  "total": 30,
   "licitaciones": [
-    {
-      "CodigoExterno": "1057049-464-CO26",
-      "Nombre": "APC - MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE MONITORES CARDIOFETALES",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:30:00"
-    },
-    {
-      "CodigoExterno": "1057489-382-LE26",
-      "Nombre": "Servicio de Mantenimiento Preventivo y Correctivo de Arco C Philips perteneciente al Servicio de Pabellón Central del Hospital del Salvador",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:00:00"
-    },
-    {
-      "CodigoExterno": "1057489-389-LE26",
-      "Nombre": "Servicio de Mantenimiento Preventivo para Equipo de Rayos X marca Philips modelo Essenta DR por un periodo de doce 12 meses perteneciente al Servicio de Urgencias del Hospital del Salvador",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:00:00"
-    },
     {
       "CodigoExterno": "1057539-176-LR26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO- CORRECTIVO TAC INCLUYE VISITA DIAGNÓSTICO Y REPUESTOS SOLIC 2026-1342",
@@ -33,16 +15,16 @@
       "FechaCierre": "2027-01-22T09:00:00"
     },
     {
+      "CodigoExterno": "1210489-21-LP26",
+      "Nombre": "MANTENIMIENTO PREVENTIVO EQUIPOS MARCA SHIMADZU",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-12T15:00:00"
+    },
+    {
       "CodigoExterno": "1224953-35-CO26",
       "Nombre": "Mantención Equipo Rayos X SAR Ancud 2026-2028",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-24T10:00:00"
-    },
-    {
-      "CodigoExterno": "1388974-31-LE26",
-      "Nombre": "REPARACION Y MANTENIMIENTO PREVENTIVO ASCENSORES",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T17:00:00"
     },
     {
       "CodigoExterno": "1422825-39-LP26",
@@ -51,46 +33,16 @@
       "FechaCierre": "2027-01-04T16:00:00"
     },
     {
-      "CodigoExterno": "1499-219-LP26",
-      "Nombre": "SAM servicios de mantenimiento preventivo y correctivo de equipos de anatomía patológica",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T18:00:00"
-    },
-    {
-      "CodigoExterno": "1499-220-LP26",
-      "Nombre": "SAM MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS CLÍNICOS ARCO C",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-22T18:00:00"
-    },
-    {
-      "CodigoExterno": "1499-222-LP26",
-      "Nombre": "SAM Servicios de mantenimiento preventivo y correctivo de grupo electrógeno",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-22T18:00:00"
-    },
-    {
       "CodigoExterno": "1514-148-LR26",
       "Nombre": "SERVICIO DE ARRIENDO DE FACOEMULSIFICADOR Y MICROSCOPIO ÓPTICO PARA CIRUGÍA DE CATARATA CON INSTALACIÓN CAPACITACIÓN Y MANTENCIÓN PARA EL HOSPITAL DE CASTRO",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-28T17:20:00"
     },
     {
-      "CodigoExterno": "1562-101-LE26",
-      "Nombre": "PARKAS 3 EN 1 EPP FUNCIONARIOS MINERÍA",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-22T12:00:00"
-    },
-    {
       "CodigoExterno": "1697-57-LE26",
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA PORTONES AUTOMATIZADOS DE TRIBUNALES DE LA JURISDICCIÓN DE ANTOFAGASTA",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-28T16:00:00"
-    },
-    {
-      "CodigoExterno": "1952-111-LE26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA SISTEMA PUESTA A TIERRA DEL HOSPITAL DE VILLARRICA",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:00:00"
     },
     {
       "CodigoExterno": "2080-389-LE26",
@@ -108,7 +60,7 @@
       "CodigoExterno": "2145-94-LE26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS MÉDICOS",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-24T11:59:00"
+      "FechaCierre": "2026-12-28T20:00:00"
     },
     {
       "CodigoExterno": "2145-98-L126",
@@ -123,16 +75,10 @@
       "FechaCierre": "2027-01-04T20:00:00"
     },
     {
-      "CodigoExterno": "2146-91-LE26",
-      "Nombre": "CONV. MANTENCIÓN EQUIPO DE RAYOS X OSTEOPULMONAR",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:05:00"
-    },
-    {
       "CodigoExterno": "2173-39-LE26",
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE ASCENSORES DE EDIFICIOS SAN MARTÍN 950 DE SANTIAGO SAN MARTÍN N° 521 Y CHACABUCO N° 195 DE COLINA  ",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-22T15:00:00"
+      "FechaCierre": "2026-12-24T11:59:59"
     },
     {
       "CodigoExterno": "2178-31-L126",
@@ -153,22 +99,16 @@
       "FechaCierre": "2026-12-28T15:01:00"
     },
     {
-      "CodigoExterno": "3326-68-LE26",
-      "Nombre": "SUMINISTRO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE VEHÍCULOS FISCALES MARCA SSANGYONG - KGM COLOR FABRICA DE CARGO DE CARABINEROS DE CHILE SEGÚN BASES ADMINISTRATIVAS Y TÉCNICAS",
+      "CodigoExterno": "2410-134-L126",
+      "Nombre": "Servicio de estudio de radiación de salas de emisión de rayos X",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:30:00"
-    },
-    {
-      "CodigoExterno": "3326-70-LE26",
-      "Nombre": "SUMINISTRO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE VEHÍCULOS FISCALES MARCA NISSAN COLOR FABRICA DE CARGO DE CARABINEROS DE CHILE SEGÚN BASES ADMINISTRATIVAS Y TÉCNICAS",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T15:30:00"
+      "FechaCierre": "2027-01-05T15:00:00"
     },
     {
       "CodigoExterno": "3840-15-LE26",
       "Nombre": "Estudio Hidrogeológico Abasto Agua Potable Gorbea",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-23T15:30:00"
+      "FechaCierre": "2027-01-08T15:30:00"
     },
     {
       "CodigoExterno": "407-176-LR26",
@@ -213,16 +153,16 @@
       "FechaCierre": "2026-12-24T09:00:00"
     },
     {
-      "CodigoExterno": "5349-162-LE26",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAVACHATAS QUE INCLUYE REPUESTOS DEL HPH",
+      "CodigoExterno": "4346-12-LE26",
+      "Nombre": "Mantenimiento Preventivo y Correctivo de Equipamiento Industrial e Infraestructura",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-22T15:01:00"
+      "FechaCierre": "2027-01-08T17:25:00"
     },
     {
-      "CodigoExterno": "552578-71-LE26",
-      "Nombre": "ESTUDIOS HIDROGEOLÓGICOS SECTOR LA GLORIA SAN RICARDO Y BAJO LA PEÑA COMUNA SAN RAFAEL",
+      "CodigoExterno": "707427-40-L126",
+      "Nombre": "SERVICIO DE INSPECCIÓN, MANTENIMIENTO PREVENTIVO DE ASCENSORES DE SALAS CUNAS Y JARDINES INFANTILES DE FUNDACIÓN INTEGRA REGION DE MAGALLANES",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T18:00:00"
+      "FechaCierre": "2026-12-31T15:00:00"
     },
     {
       "CodigoExterno": "732-22-LE26",
@@ -241,12 +181,6 @@
       "Nombre": "MEJORAS TÉCNICAS Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO MONTACAMILLAS Y MONTACARGA",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-29T13:45:00"
-    },
-    {
-      "CodigoExterno": "948354-190-LE26",
-      "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON REPUESTOS INCLUIDOS PARA TEST DE ESFUERZO FULL VISIÓN MODELO TMX 428 PARA EL HOSPITAL DIPRECA",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-21T16:00:00"
     }
   ]
 }
