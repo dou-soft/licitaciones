@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-23T11:38:22.317943Z",
-  "total": 30,
+  "actualizado": "2026-12-25T11:36:06.276798Z",
+  "total": 28,
   "licitaciones": [
     {
-      "CodigoExterno": "1057539-176-LR26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO- CORRECTIVO TAC INCLUYE VISITA DIAGNÓSTICO Y REPUESTOS SOLIC 2026-1342",
+      "CodigoExterno": "1057420-50-LE26",
+      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO REPARATIVO Y CERTIFICACIÓN ANUAL DEL ASCENSOR HOSPITAL DE LA FAMILIA Y LA COMUNIDAD DE HUÉPIL POR UN PERIODE DE 36 MESES ",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-23T15:00:00"
+      "FechaCierre": "2027-01-04T15:30:00"
     },
     {
       "CodigoExterno": "1180922-32-LR26",
@@ -19,12 +19,6 @@
       "Nombre": "MANTENIMIENTO PREVENTIVO EQUIPOS MARCA SHIMADZU",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-12T15:00:00"
-    },
-    {
-      "CodigoExterno": "1224953-35-CO26",
-      "Nombre": "Mantención Equipo Rayos X SAR Ancud 2026-2028",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-24T10:00:00"
     },
     {
       "CodigoExterno": "1422825-39-LP26",
@@ -51,12 +45,6 @@
       "FechaCierre": "2026-12-28T15:01:00"
     },
     {
-      "CodigoExterno": "2115-40-LE26",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO DE CALDERAS DEL CRS DE MAIPÚ",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-24T11:24:00"
-    },
-    {
       "CodigoExterno": "2145-94-LE26",
       "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS MÉDICOS",
       "CodigoEstado": 5,
@@ -72,13 +60,7 @@
       "CodigoExterno": "2145-99-L126",
       "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE AMBULANCIA DE EMERGENCIA, HOSPITAL SAN PEDRO DE LOS VILOS",
       "CodigoEstado": 5,
-      "FechaCierre": "2027-01-04T20:00:00"
-    },
-    {
-      "CodigoExterno": "2173-39-LE26",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE ASCENSORES DE EDIFICIOS SAN MARTÍN 950 DE SANTIAGO SAN MARTÍN N° 521 Y CHACABUCO N° 195 DE COLINA  ",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-24T11:59:59"
+      "FechaCierre": "2027-01-07T20:00:00"
     },
     {
       "CodigoExterno": "2178-31-L126",
@@ -96,7 +78,7 @@
       "CodigoExterno": "2332-94-LE26",
       "Nombre": "CONTRATO DE SERVICIO DE MANTENIMIENTO PREVENTIVO PARA PLANTA DE TRATAMIENTO DE AGUA SISTEMA DE DISTRIBUCIÓN DE AGUA TRATADA Y SALA DE REUTILIZACIÓN PROGRAMA DE SALUD RENAL MUNICIPAL",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-28T15:01:00"
+      "FechaCierre": "2026-12-30T15:01:00"
     },
     {
       "CodigoExterno": "2410-134-L126",
@@ -147,16 +129,22 @@
       "FechaCierre": "2027-01-08T15:00:00"
     },
     {
-      "CodigoExterno": "4083-23-LE26",
-      "Nombre": "Equipo de Rayos X Trifásico Osteopulmonar",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-24T09:00:00"
-    },
-    {
       "CodigoExterno": "4346-12-LE26",
       "Nombre": "Mantenimiento Preventivo y Correctivo de Equipamiento Industrial e Infraestructura",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-08T17:25:00"
+    },
+    {
+      "CodigoExterno": "630-37-L126",
+      "Nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE CÁMARAS DE SEGURIDAD DE LA SUBSECRETARÍA DEL TRABAJO",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-04T15:00:00"
+    },
+    {
+      "CodigoExterno": "634-114-LR26",
+      "Nombre": "5 MÁQUINAS DE RAYOS X",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-27T16:30:00"
     },
     {
       "CodigoExterno": "707427-40-L126",
@@ -165,16 +153,16 @@
       "FechaCierre": "2026-12-31T15:00:00"
     },
     {
-      "CodigoExterno": "732-22-LE26",
-      "Nombre": "PASAJES INTERNACIONALES PARA SUBSECRETARÍA MINERÍA",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-23T15:01:00"
-    },
-    {
       "CodigoExterno": "813-136-LE26",
       "Nombre": "LLAMA A LICITACIÓN PÚBLICA PARA LA PP  03.2027 ADQUISICIÓN DEL SERVICIO DE  MANTENIMIENTO PREVENTIVO Y CALIBRACIÓN  A BOMBAS DE MUESTREOS PERTENECIENTE A LA SECCION RIESGOS QUÍMICOS",
       "CodigoEstado": 5,
       "FechaCierre": "2026-12-30T15:00:00"
+    },
+    {
+      "CodigoExterno": "867990-204-L126",
+      "Nombre": "95812-95813 - Servicio mantenimiento preventivo",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-05T15:00:00"
     },
     {
       "CodigoExterno": "898-250-LE26",
