@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T11:42:32.376509Z",
-  "total": 28,
+  "actualizado": "2026-12-30T11:37:35.773621Z",
+  "total": 30,
   "licitaciones": [
     {
       "CodigoExterno": "1057420-50-LE26",
@@ -27,28 +27,16 @@
       "FechaCierre": "2027-01-04T16:00:00"
     },
     {
-      "CodigoExterno": "1514-148-LR26",
-      "Nombre": "SERVICIO DE ARRIENDO DE FACOEMULSIFICADOR Y MICROSCOPIO ÓPTICO PARA CIRUGÍA DE CATARATA CON INSTALACIÓN CAPACITACIÓN Y MANTENCIÓN PARA EL HOSPITAL DE CASTRO",
+      "CodigoExterno": "1490160-56-LE26",
+      "Nombre": "SUMINISTRO DE SERVICIO DE MANTENIMIENTO PREVENTIVO CORRECTIVO Y EMERGENCIAS DE ÁREAS VERDES DE ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE LOS PARQUES",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-28T17:20:00"
+      "FechaCierre": "2027-01-12T16:00:00"
     },
     {
-      "CodigoExterno": "1697-57-LE26",
-      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA PORTONES AUTOMATIZADOS DE TRIBUNALES DE LA JURISDICCIÓN DE ANTOFAGASTA",
+      "CodigoExterno": "1499-237-LP26",
+      "Nombre": "SAM MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS CLÍNICOS ARCO C",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-28T16:00:00"
-    },
-    {
-      "CodigoExterno": "2080-389-LE26",
-      "Nombre": "COMPRA FUNDAS PARA MICROSCOPIO Y OTROS PARA HDFRZ",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-28T15:01:00"
-    },
-    {
-      "CodigoExterno": "2145-94-LE26",
-      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS MÉDICOS",
-      "CodigoEstado": 5,
-      "FechaCierre": "2026-12-28T20:00:00"
+      "FechaCierre": "2027-01-18T18:00:00"
     },
     {
       "CodigoExterno": "2145-98-L126",
@@ -85,6 +73,12 @@
       "Nombre": "Servicio de estudio de radiación de salas de emisión de rayos X",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-05T15:00:00"
+    },
+    {
+      "CodigoExterno": "3250-30-LE26",
+      "Nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO DEL PARQUE AUTORMOTRIZ DE LA JURISDICCIÓN DE LA GOBERNACIÓN MARÍTIMA DE PUERTO MONTT",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-11T18:49:00"
     },
     {
       "CodigoExterno": "3840-15-LE26",
@@ -126,13 +120,31 @@
       "CodigoExterno": "407-186-LE26",
       "Nombre": "SERVICIO MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA 4 LAVADORAS ULTRASÓNICAS Y 3 AUTOCLAVES",
       "CodigoEstado": 5,
-      "FechaCierre": "2027-01-08T15:00:00"
+      "FechaCierre": "2027-01-14T16:00:00"
+    },
+    {
+      "CodigoExterno": "407-188-LE26",
+      "Nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO PARA CAMAS ELÉCTRICAS DE LA MARCA LINET DE HEMATOLOGÍA DEL HGGB",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-11T17:00:00"
     },
     {
       "CodigoExterno": "4346-12-LE26",
       "Nombre": "Mantenimiento Preventivo y Correctivo de Equipamiento Industrial e Infraestructura",
       "CodigoEstado": 5,
       "FechaCierre": "2027-01-08T17:25:00"
+    },
+    {
+      "CodigoExterno": "4464-70-LE26",
+      "Nombre": "PLAN DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON REPUESTOS PARA REENVASADORA UNIDOSIS DEL HOSPITAL DE CURICÓ",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-07T17:30:00"
+    },
+    {
+      "CodigoExterno": "5053-142-LE26",
+      "Nombre": "SERVICIO MANTENIMIENTO PREVENTIVO Y CORRECTIVO EQUIPOS ARCO C",
+      "CodigoEstado": 5,
+      "FechaCierre": "2027-01-08T20:00:00"
     },
     {
       "CodigoExterno": "630-37-L126",
@@ -165,10 +177,10 @@
       "FechaCierre": "2027-01-05T15:00:00"
     },
     {
-      "CodigoExterno": "898-250-LE26",
-      "Nombre": "MEJORAS TÉCNICAS Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO MONTACAMILLAS Y MONTACARGA",
+      "CodigoExterno": "875646-92-LR26",
+      "Nombre": "JCB. Servicio de mantenimiento preventivo y correctivo de Equipos Médicos",
       "CodigoEstado": 5,
-      "FechaCierre": "2026-12-29T13:45:00"
+      "FechaCierre": "2027-01-28T15:00:00"
     }
   ]
 }
